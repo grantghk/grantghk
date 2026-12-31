@@ -20,7 +20,7 @@ Cloud      : Cloudflare, Docker
 Tools      : Git, Figma
 Interests  : Everything in coding
 Learning   : Rust, Go
-Status     : Studying in High School
+Status     : Studying in High School (2027 Edition)
 ```
 
 <h1 align="center"></h1>
